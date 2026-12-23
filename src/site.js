@@ -1,4 +1,9 @@
 export const site = {
+    // The public address, such as https://www.example.com. Canonical links and the
+    // sitemap are left out until this is set, so no wrong address gets indexed.
+    url: (process.env.SITE_URL || '').replace(/\/+$/, ''),
+    geo: { latitude: 12.9689838, longitude: 100.9008093 },
+    areas: ['พัทยา', 'ชลบุรี', 'ระยอง', 'กรุงเทพฯ และปริมณฑล'],
     name: 'Dwash Vending Center',
     thaiName: 'ดีวอช ศูนย์รวมหยอดเหรียญ',
     address: '104/15 หมู่ 5 ซอยนาเกลือ10 ถนนพัทยา-นาเกลือ ตำบลนาเกลือ อำเภอบางละมุง ชลบุรี 20150',

@@ -15,7 +15,7 @@ export function lineButton(label, message, extra = '') {
 }
 
 export const image = (name, alt, className = '', eager = false) =>
-    `<img src="/images/site/${name}.webp" alt="${escapeHtml(alt)}" class="${className}"${eager ? '' : ' loading="lazy"'}>`;
+    `<img src="/images/site/${name}.webp" alt="${escapeHtml(alt)}" class="${className}"${name === 'showroom' ? ' width="1200" height="900"' : ''}${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
 
 export const pageTitle = (title, lead) => `
 <div class="wrap pt-10 sm:pt-14">

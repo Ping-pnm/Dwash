@@ -1,5 +1,6 @@
 import { site, works } from '../site.js';
 import { escapeHtml, tel } from './components.js';
+import { structuredData } from '../seo.js';
 
 const links = () => [
     ['/products', 'สินค้า'],
@@ -13,14 +14,26 @@ const navItems = (path) => links().map(([href, label]) =>
     `<li><a class="nav-link" href="${href}"${href === path ? ' aria-current="page"' : ''}>${label}</a></li>`
 ).join('') + '<li><a class="nav-link nav-repair" href="/contact#repair">แจ้งซ่อม</a></li>';
 
-export function layout({ path, title, description, body }) {
+export function layout({ path, title, description, body, noindex = false }) {
+    const fullTitle = `${title} | ${site.thaiName.split(' ')[0]} Dwash`;
+    const address = site.url && !noindex ? `${site.url}${path}` : '';
     return `<!DOCTYPE html>
 <html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>${escapeHtml(title)} – ${site.name}</title>
+    <title>${escapeHtml(fullTitle)}</title>
     <meta name="description" content="${escapeHtml(description)}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="th_TH">
+    <meta property="og:site_name" content="${site.name}">
+    <meta property="og:title" content="${escapeHtml(fullTitle)}">
+    <meta property="og:description" content="${escapeHtml(description)}">
+    ${noindex ? '<meta name="robots" content="noindex">' : ''}
+    ${address ? `<link rel="canonical" href="${address}">
+    <meta property="og:url" content="${address}">
+    <meta property="og:image" content="${site.url}/images/site/showroom.webp">` : ''}
+    <script type="application/ld+json">${structuredData(path)}</script>
     <link rel="icon" href="/images/Dwash_logo.png">
     <link rel="stylesheet" href="/styles/app.css">
     <script src="/scripts/main.js" defer></script>

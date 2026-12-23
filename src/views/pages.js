@@ -1,5 +1,6 @@
 import { site, works } from '../site.js';
 import { categories } from '../products.js';
+import { faq } from '../faq.js';
 import { closing, image, lineButton, pageTitle, productCard, proof, tel, escapeHtml } from './components.js';
 
 const general = 'สนใจสอบถามสินค้าดีวอช';
@@ -11,7 +12,7 @@ export const home = () => `
 <section class="wrap grid items-center gap-8 py-10 lg:grid-cols-2 lg:py-16">
     <div>
         <h1 class="h1">เครื่อง<span class="whitespace-nowrap">หยอดเหรียญ</span> <span class="whitespace-nowrap">ครบ จบที่ดีวอช</span></h1>
-        <p class="lead mt-4">ผลิต จำหน่าย ติดตั้ง และซ่อม ในชลบุรี พัทยา ระยอง กรุงเทพฯ และปริมณฑล</p>
+        <p class="lead mt-4">ผลิต จำหน่าย ติดตั้ง และซ่อมเครื่องซักผ้าหยอดเหรียญ ในพัทยา ชลบุรี ระยอง กรุงเทพฯ และปริมณฑล</p>
         <div class="mt-6 flex flex-wrap gap-3">
             ${lineButton('ปรึกษาฟรีทาง LINE', general)}
             <a class="btn btn-outline" href="/products">ดูสินค้า</a>
@@ -25,7 +26,7 @@ export const home = () => `
 </section>
 <section class="bg-brand-50"><div class="wrap py-10">${proof()}</div></section>
 <section class="wrap flex flex-col items-start gap-4 py-14">
-    <h2 class="h2">อยากเปิดร้านสะดวกซัก?</h2>
+    <h2 class="h2">อยากเปิดร้านสะดวกซักในพัทยา?</h2>
     <p class="lead">ไม่มีประสบการณ์ก็เริ่มได้ เราให้คำปรึกษาและประเมินพื้นที่ฟรี</p>
     <a class="btn btn-primary" href="/laundromat">ดูขั้นตอนเปิดร้าน</a>
 </section>`;
@@ -66,7 +67,7 @@ ${without.length ? `<div class="wrap py-8">
 };
 
 export const laundromat = () => `
-${pageTitle('เปิดร้านสะดวกซัก', 'สร้างรายได้จากพื้นที่ของคุณ ไม่มีประสบการณ์ก็เริ่มได้')}
+${pageTitle('เปิดร้านสะดวกซักในพัทยาและชลบุรี', 'ดีวอชช่วยคุณเปิดร้าน ตั้งแต่ประเมินพื้นที่ ติดตั้งเครื่องซักผ้าหยอดเหรียญ จนถึงดูแลหลังการขาย')}
 <div class="wrap py-8">
     ${lineButton('ปรึกษาและประเมินพื้นที่ฟรี', shop)}
 </div>
@@ -97,6 +98,16 @@ ${pageTitle('เปิดร้านสะดวกซัก', 'สร้าง
             </li>`).join('')}
         </ol>
     </div>
+</section>
+<section class="wrap py-12" aria-labelledby="faq-heading">
+    <h2 id="faq-heading" class="h2 mb-6">คำถามที่พบบ่อย</h2>
+    <dl class="max-w-3xl divide-y divide-slate-200">
+        ${faq.map(([question, answer]) => `
+        <div class="py-4">
+            <dt class="h3">${question}</dt>
+            <dd class="mt-1 text-slate-600">${answer}</dd>
+        </div>`).join('')}
+    </dl>
 </section>
 ${closing('พร้อมเริ่มแล้ว? คุยกับเราได้เลย', shop)}`;
 
