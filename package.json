@@ -2,15 +2,18 @@
   "name": "dwash",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "build:css": "tailwindcss -i tailwind/input.css -o public/styles/app.css --minify",
+    "dev": "node --watch server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@fontsource-variable/noto-sans-thai": "^5.3.1",
     "@tailwindcss/cli": "^4.1.17",
     "express": "^5.2.1",
     "tailwindcss": "^4.1.17"
