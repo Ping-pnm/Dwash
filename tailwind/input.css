@@ -1,1 +1,61 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+@source "../src";
+
+@font-face {
+    font-family: "Noto Sans Thai";
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("/fonts/noto-sans-thai-thai-wght-normal.woff2") format("woff2");
+    unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+@font-face {
+    font-family: "Noto Sans Thai";
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("/fonts/noto-sans-thai-latin-wght-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+2013-2014, U+2018-201D, U+2022, U+2026;
+}
+
+@theme {
+    --font-sans: "Noto Sans Thai", system-ui, sans-serif;
+    --color-brand-50: #eef6f9;
+    --color-brand-700: #2a6479;
+    --color-brand-900: #1a3a5f;
+    --color-brand-950: #122a46;
+    --color-line: #06c755;
+    --color-line-ink: #052e16;
+}
+
+@layer base {
+    html { -webkit-font-smoothing: antialiased; }
+    body { @apply text-slate-900 leading-relaxed; }
+    p { @apply text-pretty; }
+}
+
+@layer components {
+    .wrap { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+    .h1 { @apply text-3xl font-bold leading-snug text-brand-900 text-balance sm:text-4xl; }
+    .h2 { @apply text-2xl font-bold leading-snug text-brand-900 text-balance; }
+    .h3 { @apply text-lg font-bold leading-snug text-brand-900; }
+    .lead { @apply max-w-xl text-lg text-slate-600 text-pretty; }
+    .btn { @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg border px-5 py-2 text-center font-semibold; }
+    .btn-line { @apply border-transparent bg-line text-line-ink hover:brightness-95; }
+    .btn-primary { @apply border-transparent bg-brand-700 text-white hover:bg-brand-900; }
+    .btn-outline { @apply border-brand-700 bg-white text-brand-900 hover:bg-brand-50; }
+    .link { @apply underline underline-offset-4; }
+    .link-dark { @apply text-brand-700 underline underline-offset-4; }
+    .card { @apply overflow-hidden rounded-2xl border border-slate-200 bg-white; }
+    .photo { @apply rounded-2xl outline-1 -outline-offset-1 outline-black/10; }
+    .step { @apply flex size-10 items-center justify-center rounded-full bg-brand-700 font-bold text-white; }
+    .nav-link { @apply flex min-h-11 items-center rounded-lg px-3 font-medium text-brand-900 hover:bg-brand-50; }
+    .nav-link[aria-current="page"] { @apply bg-brand-50 font-bold underline decoration-2 underline-offset-8; }
+    .nav-repair { @apply text-brand-700; }
+    .menu > summary { @apply list-none; }
+    .menu > summary::-webkit-details-marker { @apply hidden; }
+    .menu-panel { @apply absolute inset-x-0 top-full z-10 border-b border-slate-200 bg-white shadow-lg; }
+    .facts { @apply grid gap-x-6 gap-y-1 sm:grid-cols-[auto_1fr] sm:gap-y-3; }
+    .facts dt { @apply mt-2 font-semibold sm:mt-0; }
+    .skip-link { @apply sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-2 focus:z-10 focus:rounded-lg focus:bg-white focus:p-3 focus:text-brand-900; }
+    #repair { scroll-margin-top: 1rem; }
+    dialog { @apply m-auto w-[min(24rem,calc(100%-2rem))] rounded-2xl p-5 backdrop:bg-black/60; overscroll-behavior: contain; }
+}
