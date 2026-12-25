@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dwash | Water vending machines</title>
+<link rel="stylesheet" href="../public/styles/language.css">
+<script defer src="../public/water.js"></script>
+<script defer src="../public/language.js"></script>
+<link rel="stylesheet" href="../public/styles/home.css">
+<link rel="stylesheet" href="../public/styles/laundry.css">
+
+</head>
+<body>
+<header><nav>
+<a href="../index.html"><img class="logo" src="../public/images/Dwash_logo.png" alt="ดีวอช หน้าแรก"></a>
+<div class="links"><a href="products.html" aria-current="page">สินค้าและบริการ</a><a href="works.html">ผลงานของเรา</a><a href="aboutus.html">เกี่ยวกับเรา</a><a href="contact.html">ติดต่อเรา</a></div>
+<a class="button" href="tel:0815703077"><svg viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q-1 3-8 0Q4 16 3 6Z"/></svg>081-570-3077</a>
+<button type="button" id="language" lang="en" aria-label="Switch to English" hidden>EN</button>
+</nav></header>
+<main class="hero">
+  <div class="wrap">
+    <a class="back" href="products.html#water">← ดูตู้น้ำดื่มทุกรุ่น</a>
+    <div class="plan">
+      <div>
+        <b>ตู้น้ำดื่มหยอดเหรียญ</b>
+        <h1 id="water-name"></h1>
+        <svg class="laundry-art" viewBox="0 0 360 250" aria-hidden="true">
+          <ellipse cx="180" cy="234" rx="120" ry="10" fill="#8cd7ef"/>
+          <g fill="#ffffff80" stroke="white">
+            <circle cx="76" cy="65" r="24"/><circle cx="105" cy="23" r="10"/>
+            <circle cx="289" cy="147" r="32"/><circle cx="265" cy="81" r="13"/>
+          </g>
+          <g stroke="#12639a" stroke-width="4">
+            <rect x="112" y="13" width="144" height="220" rx="16" fill="#79d4eb"/>
+            <rect x="104" y="13" width="132" height="220" rx="16" fill="white"/>
+            <rect x="119" y="69" width="77" height="126" rx="8" fill="#d8f5ff"/>
+            <path d="M146 70v12h23V70m-11 13v8M130 183h54M210 79h12m-6 11v11M123 212h93"/>
+            <path d="M149 113h18v13q12 5 12 17v34h-42v-34q0-12 12-17Z" fill="#71d7ed"/>
+            <path d="M171 23q-12 15-12 22a12 12 0 0 0 24 0q0-7-12-22Z" fill="#47c5ec"/>
+          </g>
+        </svg>
+      </div>
+      <section class="specs water-specs">
+        <h2>เลือกรุ่นตู้น้ำดื่ม</h2>
+        <div id="water-options">
+          <a href="water.html?model=D" id="model-D">D Water</a>
+          <a href="water.html?model=M" id="model-M">M Water</a>
+        </div>
+        <div class="load-guide">
+          <h2 id="filter-origin"></h2>
+          <p id="filter-notes"></p>
+        </div>
+        <h2>อุปกรณ์ภายในตู้</h2>
+        <dl id="water-parts"></dl>
+        <div class="plan-actions">
+          <a class="button" href="contact.html">ติดต่อเรา</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <a href="../index.html"><img class="footer-logo" src="../public/images/Dwash_logo.png" alt="ดีวอช หน้าแรก"></a>
+    <h2>ศูนย์รวมหยอดเหรียญ ดีวอช</h2>
+    <address>104/15 หมู่ 5 ซอยนาเกลือ 10 ถนนพัทยา-นาเกลือ <wbr>ตำบลนาเกลือ อำเภอบางละมุง ชลบุรี 20150</address>
+    <div>วันจันทร์ – วันเสาร์ เวลา 08.00 – 18.00 น.</div>
+    <div class="social">
+      <button type="button" onclick="document.querySelector('dialog').showModal()"><img src="../public/images/Line.png" alt="เปิดคิวอาร์โค้ด LINE"></button>
+      <a href="https://www.facebook.com/DwashVendingCenter" target="_blank" rel="noopener noreferrer"><img src="../public/images/Facebook.png" alt="Facebook ดีวอช"></a>
+      <a href="../index.html"><img src="../public/images/website.png" alt="ดีวอช หน้าแรก"></a>
+    </div>
+    <a href="mailto:dwash-pt@hotmail.com">dwash-pt@hotmail.com</a>
+    <div class="phones">
+      โทรศัพท์ <a href="tel:0815703077">081-570-3077</a>, <a href="tel:038225887">038-225-887</a>, <a href="tel:038415646">038-415-646</a>
+    </div>
+    <a class="map" href="contact.html">แผนที่และช่องทางติดต่อ ↗</a>
+  </div>
+</footer>
+<dialog aria-label="ติดต่อทาง LINE"><form method="dialog"><h3>สแกนเพื่อคุยกับดีวอชทาง LINE</h3><img src="../public/images/qr.png" alt="คิวอาร์โค้ด LINE ดีวอช"><p><strong>ID LINE : <a href="https://line.me/R/oaMessage/%40dwashpt" style="color:#00783a;text-decoration:underline;text-underline-offset:3px">@dwashpt</a></strong></p><button class="button">ปิด</button></form></dialog>
+</body>
+</html>

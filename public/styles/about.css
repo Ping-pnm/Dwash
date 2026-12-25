@@ -1,0 +1,70 @@
+.about .story { text-align:center }
+.story b { justify-content:center }
+.story b::after { content:""; width:35px; height:3px; background:#18b5d9; border-radius:3px }
+.about .story .more { margin:auto; padding:0 }
+.journey { --size:clamp(160px,16vw,204px); position:relative; isolation:isolate }
+.journey .waves { position:absolute; z-index:-1; width:100%; height:var(--size); left:0; top:8px }
+.journey ol { display:grid; grid-template-columns:repeat(3,1fr); list-style:none; margin:36px 0; padding:0 }
+.journey li { padding:0 5%; --accent:#057cbb }
+.journey li:nth-child(2) { --accent:#00878e; --position:50% }
+.journey li:nth-child(3) { --accent:#22589f }
+/* Frame each photo in the original company timeline without its surrounding text. */
+.portrait {
+  width:var(--size); aspect-ratio:1; border-radius:50%; margin:0 auto 20px;
+  background:white url("../images/timeline.png") var(--position,13%) 27.7% / 567% auto no-repeat;
+  border:6px solid white; outline:3px solid var(--accent);
+  box-shadow:0 0 0 10px #e4f8ffab,0 14px 28px #08467724;
+}
+.journey strong {
+  display:inline-flex; align-items:center; gap:7px; color:white; background:var(--accent);
+  padding:5px 18px; border-radius:40px; font-size:18px;
+}
+.journey strong svg { width:18px; fill:white; stroke:none }
+.journey circle { fill:var(--accent) }
+.journey h3 { font-size:21px; margin:18px 0 8px }
+.journey p { margin:0; font-size:16px; text-wrap:pretty }
+@media(max-width:850px) {
+  .journey .waves { display:none }
+  .journey ol { display:block; max-width:550px; margin:32px auto; text-align:left }
+  .journey li { position:relative; padding:0 0 36px 34px; margin-left:10px }
+  .journey li:last-child { padding-bottom:0 }
+  .journey li:not(:last-child)::before { content:""; position:absolute; left:0; top:64px; height:100%; width:3px; background:linear-gradient(#10c0cc,#156cb7) }
+  .journey li::after { content:""; position:absolute; left:-7px; top:56px; width:17px; height:17px; background:var(--accent); border-radius:50%; box-shadow:0 0 0 5px #dff7ff }
+  .portrait { width:128px; margin:0 0 20px }
+  .journey h3 { margin-top:12px }
+}
+.consult { background:linear-gradient(115deg,#e3f6ff,#f6fcff) }
+.consult .wrap { display:grid; grid-template-columns:1fr 1fr; gap:7%; align-items:center }
+.consult dl { background:white; border-radius:24px; margin:0; padding:26px 32px; box-shadow:0 10px 28px #1036580b }
+.consult dt { font-weight:bold; color:#006fa5 }
+.consult dd { color:#425f78; margin:4px 0 0; font-size:16px }
+.consult dd + dt { margin-top:16px; border-top:1px solid #deedf5; padding-top:16px }
+.consult dd a { white-space:nowrap; color:var(--ink) }
+.about .brands { padding:32px 0 }
+.brands img { display:block; width:min(100%,820px); margin:auto }
+@media(max-width:850px) {
+  .consult .wrap { grid-template-columns:1fr; gap:28px }
+  .consult dl { padding:20px }
+}
+
+.journey li:nth-child(2) .portrait {
+  width:calc(var(--size) * 1.12);
+  margin-top:calc(var(--size) * -.06);
+  margin-bottom:calc(20px - var(--size) * .06);
+}
+.journey li:nth-child(2) strong { font-size:20px; padding:6px 20px }
+/* Center the artwork within the original off-center square canvas. */
+.journey .group-mark {
+  background:white url("../images/Dgroup_logo.png") 92% 47% / 118% auto no-repeat;
+}
+@media(max-width:850px) {
+  .journey { --size:128px }
+  .journey li:nth-child(2) .portrait { margin:0 0 20px }
+  .journey li:nth-child(2) strong { font-size:19px; padding:6px 14px }
+}
+
+.about h1 .brand-name {
+  display: inline;
+  font: inherit;
+}
+html:lang(th) .about h1 .brand-name { color: inherit }

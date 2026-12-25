@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานของเรา | ดีวอช ศูนย์รวมหยอดเหรียญ พัทยา</title>
+<link rel="stylesheet" href="../public/styles/language.css">
+<script defer src="../public/language.js"></script>
+<link rel="stylesheet" href="../public/styles/home.css">
+<link rel="stylesheet" href="../public/styles/works.css">
+</head>
+<body>
+<header><nav>
+<a href="../index.html"><img class="logo" src="../public/images/Dwash_logo.png" alt="ดีวอช หน้าแรก"></a>
+<div class="links"><a href="products.html">สินค้าและบริการ</a><a href="works.html" aria-current="page">ผลงานของเรา</a><a href="aboutus.html">เกี่ยวกับเรา</a><a href="contact.html">ติดต่อเรา</a></div>
+<a class="button" href="tel:0815703077"><svg viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q-1 3-8 0Q4 16 3 6Z"/></svg>081-570-3077</a>
+<button type="button" id="language" lang="en" aria-label="Switch to English" hidden>EN</button>
+</nav></header>
+<main>
+  <section class="hero">
+    <div class="wrap works-intro">
+      <div>
+        <b>DWASH VENDING CENTER</b>
+        <h1>ผลงานของเรา</h1>
+        <p>อยากดูตัวอย่างงานติดตั้งที่เหมาะกับพื้นที่ของคุณ?</p>
+        <button class="button line-consult" type="button" onclick="document.getElementById('line').showModal()">ขอดูผลงานทาง LINE</button>
+      </div>
+      <svg viewBox="0 0 330 220" aria-hidden="true">
+        <ellipse cx="165" cy="197" rx="132" ry="10" fill="#9eddf1"/>
+        <g fill="#ffffff88" stroke="white"><circle cx="48" cy="65" r="26"/><circle cx="80" cy="24" r="10"/><circle cx="289" cy="143" r="31"/></g>
+        <g stroke="#12639a" stroke-width="4">
+          <rect x="67" y="56" width="196" height="139" rx="8" fill="#fff"/>
+          <path d="M77 27h176l22 44H55Z" fill="#58d5ea"/>
+          <path d="M55 71a22 22 0 0 0 44 0m44 0a22 22 0 0 0 44 0m44 0a22 22 0 0 0 44 0" fill="#58d5ea"/>
+          <path d="M112 27 99 71a22 22 0 0 0 44 0l4-44Zm71 0 4 44a22 22 0 0 0 44 0l-13-44Z" fill="white"/>
+          <path d="M99 71h44m44 0h44"/>
+          <path d="M201 195v-82h44v82" fill="#dbf7ff"/><path d="M211 150v10"/>
+          <g id="machine"><rect x="81" y="117" width="50" height="67" rx="5" fill="#dbf7ff"/><circle cx="106" cy="157" r="17" fill="#55cfe7"/><path d="M81 132h50m-41-8h7m-6 33q7-7 15 0t15 0"/></g>
+          <use href="#machine" x="57"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+  <section class="wrap portfolio">
+    <b>DWASH GALLERY</b>
+    <h2>ดีวอช พัทยา</h2>
+    <div class="gallery">
+      <button type="button" class="photo showroom" aria-haspopup="dialog" onclick="document.getElementById('showroom').showModal()">
+        <span class="picture" aria-hidden="true"></span>
+        <span class="caption">ภายในโชว์รูมดีวอช พัทยา<span aria-hidden="true">↗</span></span>
+      </button>
+      <dialog class="preview showroom" id="showroom" aria-labelledby="showroom-title">
+        <form method="dialog">
+          <div class="picture"></div>
+          <h3 id="showroom-title">ภายในโชว์รูมดีวอช พัทยา</h3>
+          <button class="button">ปิด</button>
+        </form>
+      </dialog>
+      <button type="button" class="photo store" aria-haspopup="dialog" onclick="document.getElementById('store').showModal()">
+        <span class="picture" aria-hidden="true"></span>
+        <span class="caption">หน้าร้านดีวอชในพัทยา<span aria-hidden="true">↗</span></span>
+      </button>
+      <dialog class="preview store" id="store" aria-labelledby="store-title">
+        <form method="dialog">
+          <div class="picture"></div>
+          <h3 id="store-title">หน้าร้านดีวอชในพัทยา</h3>
+          <button class="button">ปิด</button>
+        </form>
+      </dialog>
+      <button type="button" class="photo first" aria-haspopup="dialog" onclick="document.getElementById('first').showModal()">
+        <span class="picture" aria-hidden="true"></span>
+        <span class="caption">เครื่องซักผ้าหยอดเหรียญรุ่นแรกของดีวอช<span aria-hidden="true">↗</span></span>
+      </button>
+      <dialog class="preview first" id="first" aria-labelledby="first-title">
+        <form method="dialog">
+          <div class="picture"></div>
+          <h3 id="first-title">เครื่องซักผ้าหยอดเหรียญรุ่นแรกของดีวอช</h3>
+          <button class="button">ปิด</button>
+        </form>
+      </dialog>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <a href="../index.html"><img class="footer-logo" src="../public/images/Dwash_logo.png" alt="ดีวอช หน้าแรก"></a>
+    <h2>ศูนย์รวมหยอดเหรียญ ดีวอช</h2>
+    <address>104/15 หมู่ 5 ซอยนาเกลือ 10 ถนนพัทยา-นาเกลือ <wbr>ตำบลนาเกลือ อำเภอบางละมุง ชลบุรี 20150</address>
+    <div>วันจันทร์ – วันเสาร์ เวลา 08.00 – 18.00 น.</div>
+    <div class="social">
+      <button type="button" onclick="document.getElementById('line').showModal()"><img src="../public/images/Line.png" alt="เปิดคิวอาร์โค้ด LINE"></button>
+      <a href="https://www.facebook.com/DwashVendingCenter" target="_blank" rel="noopener noreferrer"><img src="../public/images/Facebook.png" alt="Facebook ดีวอช"></a>
+      <a href="../index.html"><img src="../public/images/website.png" alt="ดีวอช หน้าแรก"></a>
+    </div>
+    <a href="mailto:dwash-pt@hotmail.com">dwash-pt@hotmail.com</a>
+    <div class="phones">
+      โทรศัพท์ <a href="tel:0815703077">081-570-3077</a>, <a href="tel:038225887">038-225-887</a>, <a href="tel:038415646">038-415-646</a>
+    </div>
+    <a class="map" href="contact.html">แผนที่และช่องทางติดต่อ ↗</a>
+  </div>
+</footer>
+<dialog id="line" aria-label="ติดต่อทาง LINE"><form method="dialog"><h3>สแกนเพื่อคุยกับดีวอชทาง LINE</h3><img src="../public/images/qr.png" alt="คิวอาร์โค้ด LINE ดีวอช"><p><strong>ID LINE : <a href="https://line.me/R/oaMessage/%40dwashpt" style="color:#00783a;text-decoration:underline;text-underline-offset:3px">@dwashpt</a></strong></p><button class="button">ปิด</button></form></dialog>
+</body>
+</html>

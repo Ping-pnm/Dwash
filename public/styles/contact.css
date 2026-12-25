@@ -1,0 +1,50 @@
+.reach .contact-layout {
+  display:grid;
+  grid-template-columns: 46fr 54fr;
+  align-items:center;
+  gap:5%;
+}
+.reach h1 { font-size:clamp(44px,5vw,68px); margin:16px 0 6px }
+.reach h2 { font-size:clamp(21px,2vw,26px); color:#036b9d; margin:0 }
+.reach dl { margin:24px 0 0; font-size:16px }
+.reach dl div { position:relative; padding:12px 0 12px 58px; border-top:1px solid #c9e4f2 }
+.reach dt { color:#47657b; font-size:14px }
+.reach dt img {
+  position:absolute; top:14px; left:0; width:42px; height:42px;
+  object-fit:contain; padding:10px; border-radius:14px;
+  background:white; box-shadow:0 4px 12px #17598310;
+}
+.reach dd { margin:0; overflow-wrap:anywhere }
+.numbers a { white-space:nowrap }
+.reach .actions {
+  display:flex; flex-wrap:wrap;
+  max-width:340px; gap:12px; margin-top:14px;
+}
+.reach .actions .button {
+  flex:0 0 auto; height:50px; padding:0 18px; gap:8px;
+  color:white; font-size:clamp(14px,4vw,16px);
+}
+.reach .actions img { width:26px; height:26px }
+#location {
+  background:white; padding:8px; border-radius:36px;
+  box-shadow:0 18px 46px #10568624;
+  min-width:0;
+}
+#location iframe {
+  width:100%; display:block; height:clamp(350px,33vw,440px);
+  border:0; border-radius:29px 29px 12px 12px; background:#eaf4fa;
+}
+#location div { padding:24px }
+#location h2 { display:flex; align-items:center; gap:8px; color:var(--ink) }
+#location svg { flex-shrink:0; color:var(--blue); width:26px }
+#location address { font-style:normal; color:#425f78; margin:10px 0 20px }
+#location address a { font-weight:400 }
+#location .button { font-size:16px }
+@media(max-width:850px) {
+  .reach .contact-layout { grid-template-columns:minmax(0,1fr); gap:34px; max-width:620px }
+  #location iframe { height:clamp(270px,60vw,380px) }
+  #location div { padding:18px 12px }
+  #location .button { width:100%; padding-inline:6px; font-size:15px }
+  .reach dl div { padding-left:48px }
+  .reach dt img { width:38px; height:38px }
+}

@@ -1,0 +1,43 @@
+.back { color:#006699; font-size:16px }
+.plan { display:grid; grid-template-columns: 1fr 1.1fr; gap:7%; align-items:center; margin-top:32px }
+.plan b { line-height:1.5; font-family:inherit; font-size:20px; letter-spacing:0 }
+.plan h1 { margin:4px 0 16px }
+.laundry-art { display:block; width:min(100%,390px); margin:auto; stroke:none }
+.specs { padding:clamp(22px,4vw,44px); border-radius:28px; background:white; box-shadow:0 15px 45px #104a7014 }
+.specs h2 { font-size:23px; margin:0 }
+.specs p { margin:6px 0 24px }
+.specs .sample { font-size:15px; color:#00739e; margin-bottom:12px }
+.specs dl { margin:0 0 24px }
+.specs dl div { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #dcebf4; padding:10px 0 }
+.specs dd { text-align:center; color:#006498; background:#e4f6ff; border-radius:12px; padding:4px 14px; font-weight:bold }
+@media(max-width:760px) {
+  .plan { grid-template-columns:1fr; gap:20px }
+  .plan > div { position:relative }
+  .laundry-art { position:absolute; right:0; bottom:0; width:36% }
+  .plan b { font-size:16px; max-width:62%; gap:6px }
+  .plan b::before { display:none }
+  .plan h1 { font-size:42px; margin-bottom:0 }
+  .specs h2 { font-size:20px }
+}
+.plan-actions { display:flex; flex-wrap:wrap; gap:12px }
+.plan-actions .button { flex:1 1 185px; padding:12px; font-size:16px; text-align:center }
+
+:is(#washer-sizes, #water-options) { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:14px 0 28px }
+:is(#washer-sizes, #water-options) a { text-align:center; padding:8px 0; color:var(--blue); border:1px solid #bfdeef; border-radius:14px }
+:is(#washer-sizes, #water-options) a:is(:hover,[aria-current]) { color:white; background:var(--blue); text-decoration:none }
+:is(.washer-specs, .water-specs) { min-width:0 }
+:is(.washer-specs, .water-specs) dl div { gap:6px 12px; flex-wrap:wrap; font-size:16px }
+:is(.washer-specs, .water-specs) dd { margin:0; padding:0; background:none; text-align:left; overflow-wrap:anywhere }
+.load-guide { background:#eff9ff; border-radius:16px; padding:16px 20px; margin-bottom:24px }
+.load-guide h2 { color:#006498; font-size:18px }
+#washer-loads { margin:6px 0 0; padding-left:20px; color:#425f78; font-size:16px }
+#washer-loads li:only-child { list-style:none; margin-left:-20px }
+#washer-loads li::marker { color:var(--blue) }
+#water-options { grid-template-columns:repeat(2,1fr) }
+.water-specs .load-guide p { margin:8px 0 0; font-size:16px }
+#washer-type { font-size:clamp(30px,4vw,52px); text-wrap:balance; line-height:1.35 }
+#washer-art { display:block; width:min(52%,230px); margin:24px auto 0 }
+@media(max-width:760px) {
+  #washer-art { position:absolute; right:0; top:0; width:23%; max-width:86px; margin:0 }
+  #washer-type { max-width:74%; font-size:clamp(24px,5.5vw,34px) }
+}

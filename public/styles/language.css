@@ -1,0 +1,25 @@
+#language {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 44px;
+  min-height: 36px;
+  cursor: pointer;
+}
+#language:hover, #language:focus-visible { background: #28b6d82b }
+header nav { flex-wrap: wrap }
+header nav .button { margin-left: auto; white-space: nowrap }
+header nav .links { margin-inline: auto }
+:lang(en) .hero .actions { flex-wrap: wrap }
+@media (max-width: 1050px) {
+  header nav .links { order: 3; width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-bottom: 14px }
+}
+@media (max-width: 420px) {
+  header nav .links { display: grid; grid-template-columns: 1fr 1fr; text-align: center }
+  header nav .button { font-size: 13px; padding: 9px }
+  header nav .button svg { display: none }
+}
